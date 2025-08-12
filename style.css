@@ -918,7 +918,7 @@ cards{
     display: none;
   }
   .about_text{
-    padding: 10px;
+    padding: 20px;
   }
   .about_text h1{
   font-size: 17px;
@@ -1010,7 +1010,7 @@ cards{
     display: none;
   }
   .about_text{
-    padding: 0;
+    padding: 20px;
   }
   .about_text h1{
   font-size: 16px;
